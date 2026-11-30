@@ -1,0 +1,16 @@
+{
+  "repo": "linkedin-post-scraper",
+  "actor": "deepmine/linkedin-post-scraper",
+  "homepage": "https://apify.com/deepmine/linkedin-post-scraper",
+  "description": "LinkedIn Post Scraper via Apify, with Python, Node.js, curl, MCP, and n8n examples.",
+  "topics": [
+    "linkedin-post-scraper",
+    "linkedin-data",
+    "post-analytics",
+    "social-media-data",
+    "apify-actor",
+    "apify-api",
+    "mcp-server",
+    "n8n-workflow"
+  ]
+}

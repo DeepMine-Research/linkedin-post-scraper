@@ -1,0 +1,65 @@
+{
+  "actor": "deepmine/linkedin-post-scraper",
+  "verifiedOnUtc": "2026-11-30",
+  "source": "public API",
+  "inputFields": [
+    "postUrls",
+    "includeComments"
+  ],
+  "outputFields": {
+    "postUrl": {
+      "type": "string"
+    },
+    "text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "authorName": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "postedAt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reactions": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "comments": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "contentType": {
+      "type": "string"
+    }
+  },
+  "events": [
+    {
+      "key": "apify-default-dataset-item",
+      "name": "Post",
+      "description": "One post delivered to the dataset (its first comments, repost count and reactions by kind included). Each post is charged once per run; posts that are gone, hidden or not posts, and repeated URLs, are free.",
+      "usdPerEvent": {
+        "FREE": "0.00095",
+        "BRONZE": "0.00079",
+        "SILVER": "0.00069",
+        "GOLD": "0.00059",
+        "PLATINUM": "0.00059",
+        "DIAMOND": "0.00059"
+      },
+      "oneTime": false
+    }
+  ],
+  "defaultBuild": "0.4.4",
+  "pricingEffectiveSince": "2026-11-03T17:43:31.366Z"
+}
