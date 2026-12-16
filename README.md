@@ -47,7 +47,7 @@ Pricing checked on 2026-11-30 UTC. Prices are in USD per 1,000 events. Your Apif
 
 | Event | FREE | BRONZE | SILVER | GOLD | PLATINUM | DIAMOND | When charged |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| Post | $0.95 | $0.79 | $0.69 | $0.59 | $0.59 | $0.59 | One post delivered to the dataset (its first comments, repost count and reactions by kind included). Each post is charged once per run; posts that are gone, hidden or not posts, and repeated URLs, are free. |
+| Post | $0.45 | $0.39 | $0.34 | $0.29 | $0.29 | $0.29 | One post delivered to the dataset (its first comments, repost count and reactions by kind included). Each post is charged once per run; posts that are gone, hidden or not posts, and repeated URLs, are free. |
 
 ## SDK examples
 
