@@ -3,7 +3,7 @@
 Read individual public LinkedIn posts by URL, including text and available engagement counts. The examples call the hosted [Apify Actor](https://apify.com/deepmine/linkedin-post-scraper) and return its default dataset as JSON.
 
 <!-- price-sync: actor=deepmine/linkedin-post-scraper -->
-> **All-in price, checked December 15, 2026:** [LinkedIn Post Scraper](https://apify.com/deepmine/linkedin-post-scraper) costs $0.45 on Free and $0.29 on Business per 1,000 posts, first comments, repost count and reactions by kind included, with no start fee.
+> **All-in price, checked December 21, 2026:** [LinkedIn Post Scraper](https://apify.com/deepmine/linkedin-post-scraper) costs $0.39 on Free and $0.29 on Business per 1,000 posts, first comments, repost count and reactions by kind included, with no start fee.
 >
 > **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
 
@@ -112,7 +112,7 @@ Pricing checked on 2026-12-15 UTC. Prices are in USD per 1,000 events. Your Apif
 
 | Event | FREE | BRONZE | SILVER | GOLD | PLATINUM | DIAMOND | When charged |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| Post | $0.45 | $0.39 | $0.34 | $0.29 | $0.29 | $0.29 | One post delivered to the dataset (its first comments, repost count and reactions by kind included). Each post is charged once per run; posts that are gone, hidden or not posts, and repeated URLs, are free. |
+| Post | $0.39 | $0.39 | $0.34 | $0.29 | $0.29 | $0.29 | One post delivered to the dataset (its first comments, repost count and reactions by kind included). Each post is charged once per run; posts that are gone, hidden or not posts, and repeated URLs, are free. |
 
 ## SDK examples
 
