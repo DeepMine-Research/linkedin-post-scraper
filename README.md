@@ -2,7 +2,7 @@
 
 ## Switch from Supreme Coder in 10 seconds
 
-**From $0.29/1K LinkedIn posts, all-in, $0 start, no login. 5x cheaper than the most used LinkedIn post scraper on Apify.** Change one Actor ID and keep your input:
+**From $0.29/1K LinkedIn posts, all-in, $0 start, no login. 5x cheaper than the most used LinkedIn post scraper on Apify.** Change one Actor ID if your input holds post links or LinkedIn content search links:
 
 ```diff
 - run = client.actor("supreme_coder/linkedin-post").call(run_input=run_input)
@@ -19,6 +19,8 @@
 | Start fee | **$0** | $0.00005 per GB of memory | |
 
 USD per 1,000 posts, Apify Store list prices checked December 22, 2026. The headline is the smallest gap of the four plans, rounded down. Add-ons of the other Actor are left out. You need an Apify account and token to run it.
+
+**Profile or company links in your input?** This Actor skips them and does not charge for them. Use [LinkedIn Profile Posts](https://github.com/DeepMine-Research/linkedin-profile-posts) for profiles and [LinkedIn Company Posts](https://apify.com/deepmine/linkedin-company-posts) for company pages.
 
 **Input mapping:** `urls`, `startUrls` and `post_urls` are read as `postUrls`, `maxPosts` and `limitPerSource` as the result limit, and `scrapeComments` as `includeComments`. Date filters are accepted but not applied, so filter on `postedAt`. Moving from `harvestapi/linkedin-profile-posts`? It reads whole profiles, and this Actor reads post links and searches. Switch to [LinkedIn Profile Posts](https://github.com/DeepMine-Research/linkedin-profile-posts), which keeps that input.
 
