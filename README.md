@@ -1,10 +1,31 @@
 # LinkedIn Post Scraper
 
-Read individual public LinkedIn posts by URL, including text and available engagement counts. The examples call the hosted [Apify Actor](https://apify.com/deepmine/linkedin-post-scraper) and return its default dataset as JSON.
+## Switch from Supreme Coder in 10 seconds
+
+**From $0.29/1K LinkedIn posts, all-in, $0 start, no login. 5x cheaper than the most used LinkedIn post scraper on Apify.** Change one Actor ID and keep your input:
+
+```diff
+- run = client.actor("supreme_coder/linkedin-post").call(run_input=run_input)
++ run = client.actor("deepmine/linkedin-post-scraper").call(run_input=run_input)
+```
 
 <!-- price-sync: actor=deepmine/linkedin-post-scraper -->
-> **All-in price, checked December 21, 2026:** [LinkedIn Post Scraper](https://apify.com/deepmine/linkedin-post-scraper) costs $0.39 on Free and $0.29 on Business per 1,000 posts, first comments, repost count and reactions by kind included, with no start fee.
->
+| Price per 1,000 posts | This Actor | `supreme_coder/linkedin-post` | Cheaper |
+| --- | ---: | ---: | ---: |
+| Free | **$0.39** | $2.00 | 5x |
+| Starter | **$0.39** | $2.00 | 5x |
+| Scale | **$0.34** | $2.00 | 5x |
+| Business | **$0.29** | $2.00 | 6x |
+| Start fee | **$0** | $0.00005 per GB of memory | |
+
+USD per 1,000 posts, Apify Store list prices checked December 22, 2026. The headline is the smallest gap of the four plans, rounded down. Add-ons of the other Actor are left out. You need an Apify account and token to run it.
+
+**Input mapping:** `urls`, `startUrls` and `post_urls` are read as `postUrls`, `maxPosts` and `limitPerSource` as the result limit, and `scrapeComments` as `includeComments`. Date filters are accepted but not applied, so filter on `postedAt`. Moving from `harvestapi/linkedin-profile-posts`? It reads whole profiles, and this Actor reads post links and searches. Switch to [LinkedIn Profile Posts](https://github.com/DeepMine-Research/linkedin-profile-posts), which keeps that input.
+
+**Ready to import:** the [n8n workflow](n8n/workflow.json) and [MCP config](mcp/config.json) in this repo. More n8n, Make and MCP files are in [our templates](https://github.com/Preternix/apify-n8n-templates) and on [preternix.com](https://preternix.com/templates/).
+
+Read individual public LinkedIn posts by URL, including text and available engagement counts. The examples call the hosted [Apify Actor](https://apify.com/deepmine/linkedin-post-scraper) and return its default dataset as JSON.
+
 > **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
 
 ## Copy-paste quickstart
@@ -110,9 +131,9 @@ Selected dataset fields. Availability varies by record and input settings.
 
 ## Pricing
 
-Pricing checked on 2026-12-15 UTC. Prices are in USD per 1,000 events. Your Apify plan determines the tier. Check [current pricing](https://apify.com/deepmine/linkedin-post-scraper/pricing) before running at scale.
+USD per 1,000 events, checked December 22, 2026. Your Apify plan sets the price. Check [current pricing](https://apify.com/deepmine/linkedin-post-scraper/pricing) before running at scale.
 
-| Event | FREE | BRONZE | SILVER | GOLD | PLATINUM | DIAMOND | When charged |
+| Event | Free | Starter | Scale | Business | Platinum | Diamond | When charged |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | Post | $0.39 | $0.39 | $0.34 | $0.29 | $0.29 | $0.29 | One post delivered to the dataset (its first comments, repost count and reactions by kind included). Each post is charged once per run; posts that are gone, hidden or not posts, and repeated URLs, are free. |
 
